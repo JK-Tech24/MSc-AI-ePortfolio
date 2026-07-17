@@ -10,7 +10,7 @@ The study uses project-controls data and a transparent dashboard-based approach.
 
 The full dissertation can be accessed here:
 
-<a href="https://github.com/JK-Tech24/MSc-AI-ePortfolio/blob/main/MSc-Computing-Project/Dissertation_MSc_Computing_Project_May_26.pdf" target="_blank">View MSc Computing Project Dissertation (PDF)</a>
+<a href="https://jk-tech24.github.io/MSc-AI-ePortfolio/MSc-Computing-Project/Dissertation_MSc_Computing_Project_May_26.pdf" target="_blank">View MSc Computing Project Dissertation (PDF)</a>
 
 ## Code Availability
 
