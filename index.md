@@ -120,7 +120,7 @@ These supported version control, documentation, and organised project developmen
 
 I have also included supporting academic documents related to my MSc studies, including my **Confirmation of Studies**.
 
-- [Confirmation of Studies](https://raw.githubusercontent.com/JK-Tech24/MSc-AI-ePortfolio/main/ConfOfStudies_12696116_17062026.pdf)
+- [Confirmation of Studies](https://jk-tech24.github.io/MSc-AI-ePortfolio/ConfOfStudies_12696116_17062026.pdf)
 
 I also plan to upload my **MSc certificate** to this repository once the award has been formally confirmed.
 
