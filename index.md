@@ -1,3 +1,5 @@
+# [MSc-AI-ePortfolio](https://jk-tech24.github.io/MSc-AI-ePortfolio/)
+
 # 🎓 MSc in Artificial Intelligence – Professional e-Portfolio
 
 **Jaafar (Jeff) El-Komati**  
@@ -13,11 +15,11 @@
 
 This portfolio presents selected work completed during my **MSc in Artificial Intelligence** at the **University of Essex**.
 
-My focus throughout the programme was on practical and explainable applications of artificial intelligence, particularly where **machine learning, project-controls data, forecasting, risk analysis, and digital delivery** can support better decision-making in engineering and construction.
+My focus was on practical and explainable applications of AI, particularly where **machine learning, project-controls data, forecasting, risk analysis, and digital delivery** can support better decision-making in engineering and construction.
 
-The MSc allowed me to combine my background in **architectural engineering, construction project management, planning, project controls, and contract administration** with hands-on work in machine learning, data analysis, intelligent agents, knowledge representation, dashboards, and secure digital systems.
+The programme allowed me to combine my background in **architectural engineering, construction project management, planning, project controls, and contract administration** with hands-on work in machine learning, data analysis, intelligent agents, knowledge representation, dashboards, and secure digital systems.
 
-Rather than treating AI as a standalone discipline, my interest is in how it can be applied to real project-delivery problems in a transparent, structured, and practical way.
+My interest is in applying AI to real project-delivery problems in a transparent, structured, and practical way.
 
 ---
 
@@ -27,11 +29,13 @@ Rather than treating AI as a standalone discipline, my interest is in how it can
 
 My MSc dissertation focused on the development of an **AI-powered early-warning framework for the early detection and mitigation of schedule delays and cost overruns in construction projects**.
 
-The project was designed around a practical project-controls environment and aimed to identify emerging performance risks before they became critical.
+The framework was designed around a practical project-controls environment and aimed to identify emerging performance risks before they became critical.
+
+It combines **Earned Value Management (EVM) indicators, schedule and cost performance data, interpretable risk scoring, comparative machine-learning models, and dashboard-based visualisation** to support explainable project-control decisions.
 
 ### Project Focus
 
-The framework combines:
+The framework includes:
 
 - **Earned Value Management (EVM) indicators**
 - Schedule and cost performance data
@@ -40,8 +44,6 @@ The framework combines:
 - Comparative machine-learning models
 - Dashboard-based visualisation
 - Explainable decision support
-
-The objective was not simply to produce a prediction, but to create an approach that project professionals could understand, interpret, and use as part of normal project-controls decision-making.
 
 ### Why It Matters
 
@@ -66,8 +68,7 @@ The work explored how AI and project-controls methods can complement professiona
 
 ### View the Project
 
-- [MSc Computing Project](./MSc-Computing-Project/)
-- [View the full MSc AI e-Portfolio](https://jk-tech24.github.io/MSc-AI-ePortfolio/)
+- [MSc Computing Project](https://jk-tech24.github.io/MSc-AI-ePortfolio/MSc-Computing-Project/)
 
 ---
 
@@ -138,7 +139,7 @@ Through the MSc programme, I developed practical experience across several areas
 
 ---
 
-# Selected MSc Modules
+# MSc AI Modules
 
 The programme covered a broad range of artificial intelligence topics.
 
@@ -146,11 +147,11 @@ Modules marked with `*` are included in the mandatory e-portfolio.
 
 - Understanding Artificial Intelligence
 - Numerical Analysis
-- [Machine Learning](./Machine-Learning/) *
+- [Machine Learning](https://jk-tech24.github.io/MSc-AI-ePortfolio/Machine-Learning/) *
 - Knowledge Representation and Reasoning
-- [Research Methods and Professional Practice](./Research-Methods-and-Professional-Practice/) *
-- [Intelligent Agents](./Intelligent-Agents/) *
-- [MSc Computing Project](./MSc-Computing-Project/) *
+- [Research Methods and Professional Practice](https://jk-tech24.github.io/MSc-AI-ePortfolio/Research-Methods-and-Professional-Practice/) *
+- [Intelligent Agents](https://jk-tech24.github.io/MSc-AI-ePortfolio/Intelligent-Agents/) *
+- [MSc Computing Project](https://jk-tech24.github.io/MSc-AI-ePortfolio/MSc-Computing-Project/) *
 
 ---
 
@@ -264,7 +265,7 @@ My particular interest is in applying these capabilities to areas such as:
 - Decision-support systems
 - AI-enabled construction management
 
-The aim is to use AI as an additional project-controls capability — improving visibility, forecasting, and decision-making while keeping outputs transparent and understandable to project teams.
+The aim is to use AI as an additional project-controls capability — improving early warning, forecasting, performance visibility, and decision-making while keeping outputs transparent and understandable to project teams.
 
 ---
 
@@ -276,8 +277,8 @@ Supporting academic documentation related to the MSc programme is also available
 
 ---
 
-# About This Portfolio
+# Closing Note
 
 This e-portfolio reflects my development in artificial intelligence and my interest in applying **AI, analytics, and digital systems to practical engineering and construction challenges**.
 
-It complements my professional background in project controls and project delivery, with a particular focus on solutions that are **practical, explainable, structured, and suitable for real project environments**.
+It complements my professional background in project controls and project delivery, with a focus on solutions that are **practical, explainable, structured, and suitable for real project environments**.
