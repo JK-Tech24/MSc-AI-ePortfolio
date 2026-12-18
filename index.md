@@ -1,6 +1,6 @@
 # [MSc-AI-ePortfolio](https://jk-tech24.github.io/MSc-AI-ePortfolio/)
 
-# 🎓 ** Master of Science in Artificial Intelligence — **Merit**
+# 🎓 **MSc in Artificial Intelligence — Merit**
 
 **Jaafar (Jeff) El-Komati**  
 **Chartered Building Engineer | Project Controls & Digital Project Delivery | MSc Artificial Intelligence**
