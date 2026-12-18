@@ -1,6 +1,6 @@
 # [MSc-AI-ePortfolio](https://jk-tech24.github.io/MSc-AI-ePortfolio/)
 
-# 🎓 MSc in Artificial Intelligence – Professional e-Portfolio
+# 🎓 ** Master of Science in Artificial Intelligence — **Merit**
 
 **Jaafar (Jeff) El-Komati**  
 **Chartered Building Engineer | Project Controls & Digital Project Delivery | MSc Artificial Intelligence**
@@ -272,7 +272,7 @@ The aim is to use AI as an additional project-controls capability — improving 
 # Supporting Documents
 
 Supporting academic documentation related to the MSc programme is also available.
-
+- [MSc Artificial Intelligence with Merit — Certificate](MSc_AI_Certificate_University_of_Essex.pdf)
 - [Confirmation of Studies](https://jk-tech24.github.io/MSc-AI-ePortfolio/ConfOfStudies_12696116_17062026.pdf)
 
 ---
